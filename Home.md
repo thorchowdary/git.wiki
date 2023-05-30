@@ -14,12 +14,12 @@ commands in git:
 * git add index.html -->to add specific files in the staging area
 * git commit -m "message" --> to specify the commit message
 * `git commit -m '`
-  `code is fixed`
-  `junits are done'` --> for multiline commit message
+  *  `code is fixed`
+  *   `junits are done'` --> for multiline commit message
 * git branch --> to know the branch named
 * git log -->to see all commits
 * git status -->to see files in the tracked and untracked area
-* git restore --staged <File> --> to unstaged
+* git restore --staged File --> to unstaged
 * git push --> to push all files which are in the tracked area to remote(GitHub)
 * git pull --> it is a combination of `git fetch + git merge `
 * git fetch --> It will just fetch the commit, it won't merge the commit to the repo(local) you have to do again git merge.
